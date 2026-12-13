@@ -17,6 +17,10 @@ Cliente TCP:  socket() → connect() → sendall()/recv() → close()
 # Conexion con el cliente
 <img src="./images/conexion-cliente.png" />
 
+# Prueba de protocolo simple
+
+<img src="./images/comunicacion.png" />
+
 # Documentacion de errores
 
 ### Conexion del cliente a servidor no disponible
