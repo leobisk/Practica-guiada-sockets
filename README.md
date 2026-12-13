@@ -1,3 +1,22 @@
+# Ciclo de vida del socket
+
+Servidor TCP:  socket() → bind() → listen() → accept() → recv()/sendall() → close()
+
+Cliente TCP:  socket() → connect() → sendall()/recv() → close()
+
+
+# Socket servidor vs. socket de conexión
+
+- El servidor solo escucha y acepta nuevas conexiones.
+- Cada conexion es un socket nuevo para cada cliente.
+
+# Servidor ejecutandose
+
+<img src="./images/servidor-ejecutandose.png" />
+
+# Conexion con el cliente
+<img src="./images/conexion-cliente.png" />
+
 # Documentacion de errores
 
 ### Conexion del cliente a servidor no disponible
