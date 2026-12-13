@@ -7,5 +7,7 @@ with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as cliente:
         cliente.connect((HOST, PORT))
         mensaje = "Hoña servidor"
         cliente.sendall(mensaje.encode("utf-8"))
+        respuesta = cliente.recv(1024)
+        print(respuesta.decode())
     except ConnectionRefusedError:
         print("No hay servidor escuchando")
