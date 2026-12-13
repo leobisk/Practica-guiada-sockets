@@ -11,5 +11,8 @@ with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as servidor:
     conexion, direccion = servidor.accept()
     with conexion:
         print("Cliente conectado:", direccion)
+        datos = conexion.recv(1024)
+        print(datos)
+        print(datos.decode("utf-8"))
 
 print("Terminando ejecución")
